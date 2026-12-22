@@ -1,0 +1,23 @@
+{
+  "name": "shaik-abdul-kalam-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apple-inspired Liquid Glass developer portfolio for Shaik Abdul Kalam",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "vite": "^8.0.10"
+  }
+}
